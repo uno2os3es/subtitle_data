@@ -1,0 +1,1948 @@
+﻿1
+00:00:44,440 --> 00:00:45,440
+Hello?
+
+2
+00:00:46,800 --> 00:00:48,320
+<i>Ben?</i>
+
+3
+00:00:48,400 --> 00:00:49,400
+<i>It's me.</i>
+
+4
+00:00:51,080 --> 00:00:52,080
+You okay?
+
+5
+00:00:52,800 --> 00:00:53,800
+Yeah, I'm okay.
+
+6
+00:00:55,480 --> 00:00:57,360
+Well, to be honest, I've been better.
+
+7
+00:00:57,440 --> 00:01:00,000
+<i>The mattress... isn't great.</i>
+
+8
+00:01:01,360 --> 00:01:02,640
+<i>And the food, um...</i>
+
+9
+00:01:03,240 --> 00:01:05,280
+...I'd rather not say.
+
+10
+00:01:06,360 --> 00:01:07,800
+I just don't have the words.
+
+11
+00:01:36,600 --> 00:01:38,760
+- It's rare, how you like it.
+<i>- Thanks.</i>
+
+12
+00:01:39,640 --> 00:01:41,800
+I can't fix the bed though.
+
+13
+00:01:44,920 --> 00:01:45,920
+Hey.
+
+14
+00:01:46,480 --> 00:01:49,760
+<i>I have some bad news.
+Claire came to visit me, and she knows.</i>
+
+15
+00:01:49,840 --> 00:01:51,000
+That you're alive.
+
+16
+00:01:53,640 --> 00:01:54,640
+How does she know?
+
+17
+00:01:58,960 --> 00:01:59,960
+No idea.
+
+18
+00:02:01,440 --> 00:02:02,800
+I didn't say anything.
+
+19
+00:02:02,880 --> 00:02:04,280
+I didn't tell her.
+
+20
+00:02:07,440 --> 00:02:09,880
+- Does she know that I'm the coach?
+<i>- No, she doesn't.</i>
+
+21
+00:02:10,400 --> 00:02:12,400
+<i>But remember, she's smarter than you.</i>
+
+22
+00:02:14,240 --> 00:02:15,920
+<i>She'll figure it out eventually.</i>
+
+23
+00:02:16,000 --> 00:02:17,000
+I know.
+
+24
+00:02:18,840 --> 00:02:20,720
+And your mom? She okay?
+
+25
+00:02:24,240 --> 00:02:26,760
+The guy who kidnapped her
+is named Jean-Luc Keller.
+
+26
+00:02:27,320 --> 00:02:30,800
+You don't know him. He's a ghost
+from my past. It was a long time ago.
+
+27
+00:02:31,560 --> 00:02:33,440
+You need to protect Raoul and Claire.
+
+28
+00:02:33,960 --> 00:02:35,600
+I mean, what if he targets them?
+
+29
+00:02:36,200 --> 00:02:37,200
+It's okay.
+
+30
+00:02:39,720 --> 00:02:40,920
+I'll handle it.
+
+31
+00:02:41,680 --> 00:02:42,680
+<i>Hold on, okay?</i>
+
+32
+00:02:45,280 --> 00:02:46,280
+Okay?
+
+33
+00:02:49,000 --> 00:02:50,080
+Bon appétit.
+
+34
+00:02:52,720 --> 00:02:53,720
+Yeah, thanks.
+
+35
+00:03:10,240 --> 00:03:12,000
+{\an8}PELLEGRINI FAMILY
+
+36
+00:03:19,160 --> 00:03:21,320
+<i>These are the wealthiest people
+you've ever robbed.</i>
+
+37
+00:03:21,920 --> 00:03:24,880
+Everyone you've conned or made an enemy of
+since we've worked together.
+
+38
+00:03:24,960 --> 00:03:26,320
+That's a lot of enemies.
+
+39
+00:03:27,040 --> 00:03:30,600
+I bet you anything that the person
+who kidnapped Mariama is one of them.
+
+40
+00:03:42,320 --> 00:03:45,240
+{\an8}The bracelet you were wearing,
+did Férel steal it for you?
+
+41
+00:03:47,200 --> 00:03:50,080
+{\an8}And the Manet? Where'd you get it? Hmm?
+
+42
+00:03:51,120 --> 00:03:53,200
+{\an8}And the pearl? Where is it?
+
+43
+00:03:54,880 --> 00:03:56,160
+Let's look at something else.
+
+44
+00:04:00,480 --> 00:04:02,360
+How about him? You know him?
+
+45
+00:04:04,000 --> 00:04:05,200
+Is he part of your crew?
+
+46
+00:04:06,560 --> 00:04:08,040
+You're really desperate.
+
+47
+00:04:11,640 --> 00:04:12,640
+This man here,
+
+48
+00:04:13,720 --> 00:04:14,720
+he's dead.
+
+49
+00:04:30,640 --> 00:04:32,000
+JUDICIAL POLICE OFFICER
+
+50
+00:04:32,080 --> 00:04:34,080
+And him, the so-called buyer.
+
+51
+00:04:38,760 --> 00:04:39,760
+You know him?
+
+52
+00:04:43,800 --> 00:04:44,920
+Does he work with you?
+
+53
+00:04:48,800 --> 00:04:50,560
+Look at me when I'm talking to you.
+
+54
+00:04:55,480 --> 00:04:57,080
+I don't talk to police.
+
+55
+00:05:19,760 --> 00:05:20,760
+What's going on?
+
+56
+00:05:21,240 --> 00:05:22,240
+I got nothing new.
+
+57
+00:05:23,520 --> 00:05:27,480
+They've arrested Manon for theft.
+They're gonna transfer her to prison soon.
+
+58
+00:05:27,560 --> 00:05:28,560
+Damn it!
+
+59
+00:05:29,080 --> 00:05:30,880
+And he gave us fake money too.
+
+60
+00:05:32,160 --> 00:05:35,800
+You know where Diop's wife is working?
+
+61
+00:05:37,680 --> 00:05:39,720
+- I'll find her.
+- No.
+
+62
+00:05:39,800 --> 00:05:41,440
+You kill her when she's alone.
+
+63
+00:05:41,520 --> 00:05:44,480
+He targets Manon, we target his family.
+
+64
+00:05:44,560 --> 00:05:46,040
+No more playing around.
+
+65
+00:05:46,920 --> 00:05:47,920
+We're finished.
+
+66
+00:05:49,960 --> 00:05:50,960
+Okay.
+
+67
+00:05:58,320 --> 00:05:59,440
+{\an8}No!
+
+68
+00:05:59,960 --> 00:06:03,560
+{\an8}- What the hell is Thuram doing?
+- No way! We got this far and for what?
+
+69
+00:06:04,560 --> 00:06:06,520
+So stupid!
+
+70
+00:06:06,600 --> 00:06:09,680
+<i>It's only been a minute
+into this half of the game,</i>
+
+71
+00:06:09,760 --> 00:06:11,560
+<i>and we're starting off weak...</i>
+
+72
+00:06:13,680 --> 00:06:14,680
+Why are you here?
+
+73
+00:06:16,000 --> 00:06:17,000
+Nice to see you.
+
+74
+00:06:17,720 --> 00:06:19,120
+Uh, Bruno invited me.
+
+75
+00:06:20,120 --> 00:06:21,360
+Said you missed talking.
+
+76
+00:06:27,160 --> 00:06:28,680
+Okay, I get it.
+
+77
+00:06:28,760 --> 00:06:31,040
+- Wait! Since you're here...
+- You're saying sorry?
+
+78
+00:06:31,800 --> 00:06:33,920
+- It's not... Well, it's...
+- Okay.
+
+79
+00:06:34,000 --> 00:06:35,520
+All right! I'm sorry.
+
+80
+00:06:37,840 --> 00:06:38,840
+Please come in.
+
+81
+00:06:41,760 --> 00:06:43,560
+France is losing, and I'm depressed.
+
+82
+00:06:51,560 --> 00:06:54,400
+While you're here,
+go in the kitchen and get us the fries.
+
+83
+00:07:00,760 --> 00:07:02,520
+<i>Number 12 is on the attack...</i>
+
+84
+00:07:02,600 --> 00:07:03,960
+How are things with Keller?
+
+85
+00:07:05,000 --> 00:07:07,520
+Stop it.
+I know what you're thinking.
+
+86
+00:07:07,600 --> 00:07:11,280
+<i>Henry is open,
+but Thuram continues to go solo.</i>
+
+87
+00:07:11,880 --> 00:07:12,760
+<i>Fakes a pass...</i>
+
+88
+00:07:12,840 --> 00:07:14,320
+Yeah, I think you're crazy.
+
+89
+00:07:14,400 --> 00:07:16,160
+<i>Red card on number 12...</i>
+
+90
+00:07:16,240 --> 00:07:17,800
+Who puts ketchup away like that?
+
+91
+00:07:19,120 --> 00:07:21,120
+Someone who doesn't wanna tap the bottle.
+
+92
+00:07:21,200 --> 00:07:23,320
+<i>And Thuram regains control...</i>
+
+93
+00:07:23,400 --> 00:07:26,480
+- Smart.
+<i>- He's lining up and... Oh!</i>
+
+94
+00:07:26,560 --> 00:07:28,560
+Oh, oh, oh! Goal!
+
+95
+00:07:28,640 --> 00:07:30,520
+- Thuram scored! He did it!
+- Oh my God!
+
+96
+00:07:30,600 --> 00:07:33,240
+- He scored! Yeah!
+- Yeah!
+
+97
+00:07:37,600 --> 00:07:40,120
+Well, yes, we're going
+to have to. Absolutely.
+
+98
+00:07:40,200 --> 00:07:41,800
+For the test... Hello.
+
+99
+00:07:41,880 --> 00:07:44,640
+Once we have those results,
+we can get more information...
+
+100
+00:09:10,960 --> 00:09:12,080
+- Claire?
+- Yes.
+
+101
+00:09:19,320 --> 00:09:21,200
+Hello, Alex?
+
+102
+00:09:21,280 --> 00:09:22,280
+It's Claire.
+
+103
+00:09:22,360 --> 00:09:25,920
+Could I ask you to take Raoul home?
+I'll wait for you downstairs.
+
+104
+00:09:26,960 --> 00:09:27,960
+I'll explain then.
+
+105
+00:09:29,440 --> 00:09:30,440
+Thank you.
+
+106
+00:09:36,560 --> 00:09:39,040
+- I'm sure he was following me.
+- Who do you think it was?
+
+107
+00:09:39,120 --> 00:09:43,040
+I have no idea. Maybe someone who had
+a grudge against Assane. I don't know.
+
+108
+00:09:43,120 --> 00:09:44,240
+Or maybe Dad sent him?
+
+109
+00:09:44,800 --> 00:09:46,480
+What do you mean, "Dad sent him"?
+
+110
+00:09:47,200 --> 00:09:49,440
+Well, with him, you never really know, so...
+
+111
+00:09:50,040 --> 00:09:51,160
+He's alive. I know it.
+
+112
+00:10:01,840 --> 00:10:04,240
+Would it be okay if you came upstairs?
+
+113
+00:10:04,320 --> 00:10:05,680
+Just to take a look around?
+
+114
+00:10:06,400 --> 00:10:08,440
+- I don't feel safe.
+- No problem.
+
+115
+00:10:09,680 --> 00:10:10,680
+Thanks.
+
+116
+00:10:45,880 --> 00:10:49,760
+- It's all right, nobody's here.
+- Thank you, I appreciate it. Thank you.
+
+117
+00:10:51,200 --> 00:10:52,200
+Ah!
+
+118
+00:10:53,240 --> 00:10:54,240
+Good.
+
+119
+00:10:54,760 --> 00:10:58,440
+- I'm hungry. Can we get takeout?
+- Oh no, honey, I'll cook something.
+
+120
+00:10:59,040 --> 00:11:02,040
+I don't know, I'll make some pasta.
+Pasta and ketchup okay?
+
+121
+00:11:02,640 --> 00:11:03,640
+- Perfect.
+- Great.
+
+122
+00:11:04,720 --> 00:11:06,400
+Let's see...
+
+123
+00:11:08,920 --> 00:11:11,480
+I'm going to bed.
+We got the big game tomorrow.
+
+124
+00:11:12,040 --> 00:11:13,120
+Sounds good, sweetie.
+
+125
+00:11:13,200 --> 00:11:15,120
+You're right.
+We'll need you tomorrow.
+
+126
+00:11:15,640 --> 00:11:18,360
+- Okay, good night, Mom. Good night, Coach.
+- Good night.
+
+127
+00:11:18,440 --> 00:11:20,200
+- Good night.
+- Don't forget my sneakers.
+
+128
+00:11:20,280 --> 00:11:21,920
+Of course I won't.
+
+129
+00:11:32,080 --> 00:11:34,080
+Just leave it there. Thank you.
+
+130
+00:11:37,440 --> 00:11:40,200
+- What's this about sneakers?
+- Oh, it's nothing.
+
+131
+00:11:41,240 --> 00:11:43,920
+He wants the same sneakers
+his dad used to wear.
+
+132
+00:11:44,480 --> 00:11:45,760
+- As a lucky charm.
+- Hmm.
+
+133
+00:11:47,520 --> 00:11:51,120
+But there's something I haven't told him.
+And I'm conflicted, um...
+
+134
+00:11:51,640 --> 00:11:53,920
+I'm not sure
+if he should even go to the game.
+
+135
+00:11:54,600 --> 00:11:57,000
+I'm afraid he'll be followed.
+What do you think?
+
+136
+00:11:57,800 --> 00:11:59,160
+I think that I'll be there.
+
+137
+00:12:03,480 --> 00:12:04,880
+So you won't have to worry.
+
+138
+00:12:05,800 --> 00:12:07,560
+This game is important for Raoul.
+
+139
+00:12:07,640 --> 00:12:10,440
+- So you can count on me.
+- It's funny.
+
+140
+00:12:11,880 --> 00:12:15,880
+You have absolutely nothing
+in common with Assane, and yet you...
+
+141
+00:12:17,160 --> 00:12:19,720
+...you're so kind and considerate.
+
+142
+00:12:20,920 --> 00:12:21,920
+But...
+
+143
+00:12:23,720 --> 00:12:26,680
+I guess the one thing
+you have in common is you never worry.
+
+144
+00:12:27,200 --> 00:12:28,400
+I see.
+
+145
+00:12:30,760 --> 00:12:31,800
+But I worry a lot.
+
+146
+00:12:36,000 --> 00:12:37,320
+Do you think, um...
+
+147
+00:12:40,040 --> 00:12:43,160
+if things between us were different,
+
+148
+00:12:43,680 --> 00:12:45,840
+we could have maybe...
+
+149
+00:12:46,920 --> 00:12:49,080
+got out of the friend zone?
+
+150
+00:12:50,680 --> 00:12:52,840
+Hmm, I guess that was wrong.
+
+151
+00:12:53,360 --> 00:12:56,240
+I'm sorry, I misread that.
+
+152
+00:13:01,120 --> 00:13:02,400
+Be sure to lock the door.
+
+153
+00:13:03,560 --> 00:13:05,560
+Lock your windows and turn on the alarm.
+
+154
+00:13:07,560 --> 00:13:08,960
+I don't know how it works.
+
+155
+00:13:12,400 --> 00:13:13,400
+I can do it.
+
+156
+00:13:15,720 --> 00:13:17,120
+- Okay.
+- You have a code?
+
+157
+00:13:17,200 --> 00:13:19,240
+Yes, um, one-eight-six-four.
+
+158
+00:13:22,040 --> 00:13:23,040
+Mm-hm.
+
+159
+00:13:24,240 --> 00:13:25,360
+There.
+
+160
+00:13:26,800 --> 00:13:27,880
+It's not switched on.
+
+161
+00:13:27,960 --> 00:13:29,120
+- No?
+- No.
+
+162
+00:13:33,240 --> 00:13:34,960
+NATIONAL POLICE - POLICE PRECINCT
+
+163
+00:13:44,200 --> 00:13:46,800
+I know you worked
+with Diop to get the Manet.
+
+164
+00:13:48,000 --> 00:13:49,000
+What?
+
+165
+00:13:49,760 --> 00:13:51,280
+Stop acting like I'm stupid!
+
+166
+00:13:51,800 --> 00:13:54,000
+The Manet, the bracelet,
+all came from him.
+
+167
+00:13:54,760 --> 00:13:56,320
+Stop lying to me, Youssef.
+
+168
+00:13:58,040 --> 00:13:59,400
+Okay. Yeah, it's true.
+
+169
+00:14:00,920 --> 00:14:02,560
+He was here a few days ago.
+
+170
+00:14:03,160 --> 00:14:06,560
+Excuse me? Diop was in your office
+and you didn't arrest him?
+
+171
+00:14:06,640 --> 00:14:07,680
+Are you kidding me?
+
+172
+00:14:08,720 --> 00:14:12,240
+Well, next time you run into him,
+handcuff him and see how well you do.
+
+173
+00:14:12,800 --> 00:14:14,640
+Have you lost your mind?
+
+174
+00:14:16,080 --> 00:14:18,200
+Look, he proposed a deal to me.
+
+175
+00:14:19,200 --> 00:14:22,240
+If I helped him, he'd turn himself in.
+That's how it should've gone.
+
+176
+00:14:22,760 --> 00:14:23,760
+But then...
+
+177
+00:14:25,840 --> 00:14:27,560
+Well, he tricked me, I guess.
+
+178
+00:14:28,840 --> 00:14:31,280
+Of course he tricked you.
+What were you thinking?
+
+179
+00:14:31,360 --> 00:14:33,400
+Don't you get that he's not your friend?
+
+180
+00:14:38,880 --> 00:14:42,120
+The truth is, you don't want
+to arrest him. You admire him.
+
+181
+00:14:43,800 --> 00:14:46,680
+You didn't wanna be Ganimard,
+so you became an accomplice to Lupin.
+
+182
+00:14:49,360 --> 00:14:50,360
+You arresting me?
+
+183
+00:14:51,120 --> 00:14:52,120
+Do it.
+
+184
+00:14:53,640 --> 00:14:54,960
+You can't prove it, Sofia.
+
+185
+00:14:55,680 --> 00:14:56,680
+Right?
+
+186
+00:14:57,600 --> 00:15:00,400
+Hear that?
+You already sound like a criminal.
+
+187
+00:15:07,480 --> 00:15:09,800
+Next time he contacts you, you speak up.
+
+188
+00:15:11,200 --> 00:15:13,400
+This is your last chance.
+Do you understand me?
+
+189
+00:15:27,400 --> 00:15:29,240
+- Did she see you?
+- I think so.
+
+190
+00:15:30,440 --> 00:15:32,480
+- You think or you're sure?
+- I don't know.
+
+191
+00:15:33,640 --> 00:15:34,800
+Okay, I'm sure she did.
+
+192
+00:15:35,640 --> 00:15:36,920
+She'll be suspicious now.
+
+193
+00:15:37,000 --> 00:15:38,000
+So what?
+
+194
+00:15:59,000 --> 00:16:01,400
+As soon as she leaves her place,
+you kill her.
+
+195
+00:16:01,480 --> 00:16:02,480
+Jean-Luc...
+
+196
+00:16:02,520 --> 00:16:05,000
+"Jean-Luc" what? Huh?
+
+197
+00:16:06,240 --> 00:16:08,560
+Did you forget what I did for you?
+
+198
+00:16:09,080 --> 00:16:11,120
+Without me,
+you would've been killed in prison.
+
+199
+00:16:11,200 --> 00:16:12,280
+You kill Diop's wife.
+
+200
+00:16:12,360 --> 00:16:14,400
+I'll take care of the old lady.
+
+201
+00:16:14,480 --> 00:16:17,080
+You understand
+what I'm saying to you? Do you?
+
+202
+00:16:17,160 --> 00:16:19,160
+I'm not gonna let you
+screw this up for me.
+
+203
+00:16:44,000 --> 00:16:45,000
+Hold on.
+
+204
+00:16:46,000 --> 00:16:47,880
+Where's my water bottle?
+
+205
+00:16:51,440 --> 00:16:52,440
+You seen my bottle?
+
+206
+00:16:53,920 --> 00:16:54,920
+No.
+
+207
+00:16:55,640 --> 00:16:57,080
+Have you checked the fridge?
+
+208
+00:17:04,240 --> 00:17:05,880
+I know what you're thinking.
+
+209
+00:17:07,200 --> 00:17:11,080
+Yeah, I think you're crazy.
+Who puts ketchup away like that?
+
+210
+00:17:12,160 --> 00:17:14,800
+- Hey, I'm Alex, the new coach.
+- Nice to meet you.
+
+211
+00:17:23,840 --> 00:17:24,880
+Mom?
+
+212
+00:17:26,840 --> 00:17:27,920
+You good?
+
+213
+00:17:28,600 --> 00:17:29,760
+Yeah, I'm fine.
+
+214
+00:17:29,840 --> 00:17:31,880
+Uh, here... here you go.
+
+215
+00:17:31,960 --> 00:17:32,960
+Thank you.
+
+216
+00:17:35,040 --> 00:17:36,800
+You think he might come
+to the game tonight?
+
+217
+00:17:36,880 --> 00:17:37,920
+Um, who?
+
+218
+00:17:39,400 --> 00:17:40,400
+Uh...
+
+219
+00:17:40,840 --> 00:17:41,840
+Papa.
+
+220
+00:17:42,640 --> 00:17:43,840
+I don't know, honey.
+
+221
+00:17:58,600 --> 00:18:00,120
+There's no way!
+
+222
+00:18:21,720 --> 00:18:23,160
+- Oh!
+- Hey, pay attention!
+
+223
+00:18:23,240 --> 00:18:26,280
+I'm sorry, sir. I'm sorry.
+Someone just stole my wallet.
+
+224
+00:18:26,360 --> 00:18:28,200
+Well, it's probably someone here.
+
+225
+00:18:29,880 --> 00:18:30,880
+They're everywhere.
+
+226
+00:18:31,480 --> 00:18:34,280
+Wait a minute. Do you know
+if there's a police station nearby?
+
+227
+00:18:34,360 --> 00:18:36,520
+I have to file a complaint
+or this will happen more.
+
+228
+00:18:36,600 --> 00:18:39,880
+Sure. Go up that way 100 meters
+and turn right.
+
+229
+00:18:39,960 --> 00:18:42,680
+- Okay. God bless you, sir.
+- Of course. Goodbye, madam.
+
+230
+00:18:43,240 --> 00:18:44,800
+Hey, can you spare some change?
+
+231
+00:18:55,120 --> 00:18:56,200
+Who the hell are you?
+
+232
+00:18:56,280 --> 00:18:57,920
+Diop. Assane Diop.
+
+233
+00:18:58,000 --> 00:18:59,200
+I used to live here.
+
+234
+00:19:06,520 --> 00:19:07,520
+Thank you.
+
+235
+00:19:20,920 --> 00:19:23,680
+{\an8}TELL SANNI MOM LOVES HIM,
+BUT HE'S BETTER OFF WITHOUT ME.
+
+236
+00:19:29,520 --> 00:19:30,520
+Mama.
+
+237
+00:19:39,360 --> 00:19:40,440
+Hello, sir.
+
+238
+00:19:41,000 --> 00:19:42,560
+I'm sorry to bother you, but I...
+
+239
+00:19:42,640 --> 00:19:45,280
+I'm looking for my son.
+He used to live here.
+
+240
+00:20:07,440 --> 00:20:08,440
+Hello, Alex.
+
+241
+00:20:08,960 --> 00:20:11,800
+<i>- Hey, Claire. How are you?</i>
+- I'm fine.
+
+242
+00:20:12,800 --> 00:20:14,640
+Was the rest of your night okay?
+
+243
+00:20:14,720 --> 00:20:17,520
+<i>It was good.
+In fact, I slept very well.</i>
+
+244
+00:20:17,600 --> 00:20:19,720
+I'm sorry about yesterday. I mean...
+
+245
+00:20:20,320 --> 00:20:22,320
+<i>I hope I didn't make you uncomfortable.</i>
+
+246
+00:20:23,240 --> 00:20:25,760
+No, don't worry about it.
+It was totally all right.
+
+247
+00:20:26,400 --> 00:20:27,400
+<i>Oh, good.</i>
+
+248
+00:20:28,200 --> 00:20:30,000
+<i>Anyway, I've been thinking and...</i>
+
+249
+00:20:30,080 --> 00:20:31,600
+...just because...
+
+250
+00:20:32,400 --> 00:20:34,120
+...Assane could be alive...
+
+251
+00:20:34,640 --> 00:20:36,960
+...doesn't mean I can't move on.
+
+252
+00:20:37,680 --> 00:20:39,640
+I mean, I can see someone else.
+
+253
+00:20:40,240 --> 00:20:42,000
+Uh, yeah. Right.
+
+254
+00:20:44,320 --> 00:20:45,760
+<i>Uh, hold on. Um...</i>
+
+255
+00:20:49,400 --> 00:20:50,400
+Where are you?
+
+256
+00:20:50,480 --> 00:20:53,280
+Um,
+I'm at the Galeries Lafayette.
+
+257
+00:20:53,360 --> 00:20:56,280
+I'm looking for sneakers for Raoul,
+for tonight's game.
+
+258
+00:20:56,360 --> 00:20:58,080
+But I'm kind of lost.
+
+259
+00:20:58,160 --> 00:21:01,320
+Sneakers are on the third floor.
+Take the elevator. It's faster.
+
+260
+00:21:01,400 --> 00:21:04,520
+- Okay, the elevator, um...
+<i>- In front of you.</i>
+
+261
+00:21:05,040 --> 00:21:06,880
+I mean, the gold elevator.
+
+262
+00:21:06,960 --> 00:21:10,440
+Yeah, there is a gold one.
+You're really familiar with the Galeries.
+
+263
+00:21:10,520 --> 00:21:13,400
+- Um, which floor did you say?
+<i>- The third floor.</i>
+
+264
+00:21:14,320 --> 00:21:15,400
+Third floor.
+
+265
+00:21:16,160 --> 00:21:17,160
+Okay.
+
+266
+00:21:20,480 --> 00:21:22,640
+<i>I know
+I should find somebody new,</i>
+
+267
+00:21:22,720 --> 00:21:24,960
+<i>but meeting the right person is difficult.</i>
+
+268
+00:21:25,760 --> 00:21:26,960
+<i>Have you found someone?</i>
+
+269
+00:21:27,040 --> 00:21:28,040
+How so?
+
+270
+00:21:29,200 --> 00:21:33,040
+<i>The right person.
+I mean, are you in a relationship?</i>
+
+271
+00:21:33,120 --> 00:21:35,560
+Um, I was before, but it's over.
+
+272
+00:21:35,640 --> 00:21:36,640
+<i>Okay.</i>
+
+273
+00:21:37,200 --> 00:21:40,120
+So, does that mean
+I might have a tiny chance?
+
+274
+00:21:41,400 --> 00:21:43,160
+Are we exiting the friend zone now?
+
+275
+00:21:43,240 --> 00:21:45,360
+No, I'm exiting the elevator.
+
+276
+00:21:47,080 --> 00:21:50,360
+Okay, so I'm headed...
+I don't actually know where I'm going.
+
+277
+00:21:50,440 --> 00:21:54,040
+On your left. No, uh, on the right
+when you get off the elevator.
+
+278
+00:21:54,120 --> 00:21:56,920
+The right when off the elevator.
+
+279
+00:21:57,000 --> 00:21:58,600
+Okay, got it.
+
+280
+00:21:59,320 --> 00:22:01,000
+- There, that's it.
+<i>- Okay.</i>
+
+281
+00:22:04,280 --> 00:22:05,280
+<i>You still with me?</i>
+
+282
+00:22:05,960 --> 00:22:07,160
+Of course.
+
+283
+00:22:07,920 --> 00:22:08,920
+Good.
+
+284
+00:22:10,120 --> 00:22:11,120
+Uh, hang on.
+
+285
+00:22:11,640 --> 00:22:13,680
+- Yes?
+- Actually, I made a mistake.
+
+286
+00:22:14,320 --> 00:22:17,000
+<i>- Oh.</i>
+- Yeah, I think they're in another store.
+
+287
+00:22:17,560 --> 00:22:20,000
+They've opened one downstairs,
+across the street.
+
+288
+00:22:20,080 --> 00:22:21,080
+Are you serious?
+
+289
+00:22:21,160 --> 00:22:24,680
+Yeah, it's actually a specialized store.
+I'm sorry, really sorry.
+
+290
+00:22:24,760 --> 00:22:26,400
+Okay.
+
+291
+00:22:26,480 --> 00:22:29,280
+<i>- Back downstairs, sorry.</i>
+- That's all right.
+
+292
+00:22:32,920 --> 00:22:35,280
+So, what kind of women do you like, Alex?
+
+293
+00:22:35,840 --> 00:22:37,000
+- No.
+- Yeah.
+
+294
+00:22:37,080 --> 00:22:38,080
+No way.
+
+295
+00:22:41,840 --> 00:22:43,480
+<i>- Hello?</i>
+- Yeah?
+
+296
+00:22:45,120 --> 00:22:46,880
+<i>- Are you still there?</i>
+- Oh yeah.
+
+297
+00:22:49,320 --> 00:22:51,440
+Sir, please. Empty your pockets.
+
+298
+00:22:51,520 --> 00:22:52,760
+It's fine, it's not me.
+
+299
+00:22:53,360 --> 00:22:54,360
+Empty your pockets.
+
+300
+00:22:57,400 --> 00:22:59,080
+- What's that?
+- That's not mine.
+
+301
+00:22:59,160 --> 00:23:00,160
+That's the problem.
+
+302
+00:23:00,200 --> 00:23:02,400
+Let me go, I didn't do it!
+Okay, get off me!
+
+303
+00:23:04,960 --> 00:23:06,080
+What are you thinking?
+
+304
+00:23:07,680 --> 00:23:09,560
+<i>You don't sound very enthusiastic.</i>
+
+305
+00:23:09,640 --> 00:23:11,400
+Just thinking about the ones who got away.
+
+306
+00:23:12,760 --> 00:23:13,960
+The ones who got away?
+
+307
+00:23:15,200 --> 00:23:16,200
+Mm-hm.
+
+308
+00:23:18,080 --> 00:23:19,080
+Okay.
+
+309
+00:23:20,120 --> 00:23:22,240
+<i>- See you tonight.</i>
+- Bye.
+
+310
+00:23:43,760 --> 00:23:46,240
+- Hello, Bruno.
+- Hello, Mrs. Fouchard.
+
+311
+00:23:47,080 --> 00:23:49,960
+A surprise inspection.
+I need to speak to your guardian.
+
+312
+00:23:50,040 --> 00:23:52,120
+Uh, he's out running errands right now.
+
+313
+00:23:53,040 --> 00:23:56,000
+All right. Last time, he was at work.
+Before that, the gym.
+
+314
+00:23:57,000 --> 00:23:59,200
+I'm sorry, but I'm gonna have
+to file a report.
+
+315
+00:23:59,280 --> 00:24:02,160
+Jean-Luc's on his way.
+He's here all the time.
+
+316
+00:24:02,240 --> 00:24:03,560
+Do I know you, young man?
+
+317
+00:24:04,680 --> 00:24:07,880
+Rules are rules, so I'm writing a report
+and sending it to social services.
+
+318
+00:24:08,760 --> 00:24:10,880
+<i>Thierry scored
+two goals as well...</i>
+
+319
+00:24:11,400 --> 00:24:12,520
+Hello, Mrs. Fouchard.
+
+320
+00:24:15,400 --> 00:24:16,480
+Thanks for stopping by.
+
+321
+00:24:17,080 --> 00:24:19,200
+I was in the neighborhood
+and thought I'd check in.
+
+322
+00:24:19,280 --> 00:24:22,320
+Everything's fine. Would you like a beer
+to celebrate our victory?
+
+323
+00:24:23,000 --> 00:24:23,840
+No, thanks.
+
+324
+00:24:23,920 --> 00:24:24,920
+I'll pass.
+
+325
+00:24:25,000 --> 00:24:28,160
+<i>But at this point,
+France has no excuses...</i>
+
+326
+00:24:28,240 --> 00:24:29,720
+- Goodbye.
+- Goodbye.
+
+327
+00:24:29,800 --> 00:24:31,960
+<i>They are
+one of the top teams...</i>
+
+328
+00:24:32,040 --> 00:24:34,800
+- Oh, that was really close.
+- How many times do I have to tell you?
+
+329
+00:24:35,480 --> 00:24:38,560
+- Don't open the door for her.
+- I didn't mean to open it. I just...
+
+330
+00:24:38,640 --> 00:24:40,960
+You're talking back now?
+What's wrong with you?
+
+331
+00:24:41,640 --> 00:24:43,120
+Without me, you have nothing!
+
+332
+00:24:43,880 --> 00:24:44,880
+Okay?
+
+333
+00:24:45,520 --> 00:24:46,760
+Are you sure about that?
+
+334
+00:24:48,680 --> 00:24:49,680
+What'd you say?
+
+335
+00:24:51,040 --> 00:24:52,040
+It's fine.
+
+336
+00:24:54,240 --> 00:24:55,240
+We get it.
+
+337
+00:24:56,480 --> 00:24:57,640
+Jean-Luc, please.
+
+338
+00:24:57,720 --> 00:24:59,840
+<i>...should make France
+a clear winner.</i>
+
+339
+00:24:59,920 --> 00:25:02,080
+<i>That said, we just don't know.</i>
+
+340
+00:25:02,800 --> 00:25:07,160
+<i>All we know is that it should be
+one of the most exciting matches</i>
+
+341
+00:25:07,240 --> 00:25:09,360
+<i>we have seen all year.</i>
+
+342
+00:25:24,360 --> 00:25:25,440
+So, how did it go?
+
+343
+00:25:27,680 --> 00:25:28,680
+There was trouble.
+
+344
+00:25:29,800 --> 00:25:30,840
+Oh, was there?
+
+345
+00:25:33,080 --> 00:25:35,160
+You didn't take care of Claire and Raoul?
+
+346
+00:25:38,120 --> 00:25:39,120
+No.
+
+347
+00:25:41,760 --> 00:25:42,760
+Come on.
+
+348
+00:25:57,760 --> 00:25:58,760
+Oh damn!
+
+349
+00:26:03,600 --> 00:26:07,760
+So Claire and Raoul are still alive,
+and you also let Mariama get away.
+
+350
+00:26:25,080 --> 00:26:27,440
+FROM ARSÈNE TO ASSANE, THE LUPIN THEORY
+
+351
+00:26:35,200 --> 00:26:37,520
+THE OBJECTOR
+
+352
+00:26:47,560 --> 00:26:48,560
+Fleur?
+
+353
+00:26:49,400 --> 00:26:50,400
+Yes?
+
+354
+00:26:50,760 --> 00:26:52,240
+There's someone here for you.
+
+355
+00:26:58,200 --> 00:26:59,480
+Fleur Bélanger?
+
+356
+00:27:01,360 --> 00:27:03,920
+You're the one writing articles
+about Assane Diop?
+
+357
+00:27:04,000 --> 00:27:05,040
+Can I help you?
+
+358
+00:27:05,120 --> 00:27:06,960
+Could we speak somewhere in private?
+
+359
+00:27:08,000 --> 00:27:09,000
+I need your help.
+
+360
+00:27:21,240 --> 00:27:24,000
+- Know what's happening Sunday?
+- It's the World Cup final.
+
+361
+00:27:24,080 --> 00:27:26,480
+Hmm. And do you know where people will be?
+
+362
+00:27:26,560 --> 00:27:27,920
+Yeah, watching the match.
+
+363
+00:27:28,000 --> 00:27:29,160
+Exactly.
+
+364
+00:27:30,440 --> 00:27:34,400
+Everyone's gonna be in front of the TV.
+It's the perfect moment for a burglary.
+
+365
+00:27:35,640 --> 00:27:37,560
+We're gonna rob that store over there.
+
+366
+00:27:39,360 --> 00:27:41,680
+Sunday night,
+the French team will make history,
+
+367
+00:27:41,760 --> 00:27:43,320
+and you'll be coming home rich.
+
+368
+00:27:45,240 --> 00:27:46,520
+But why would we do that?
+
+369
+00:27:46,600 --> 00:27:47,720
+Why wouldn't we do it?
+
+370
+00:27:49,480 --> 00:27:52,880
+We're not thieves. We only did it before
+because we didn't have a choice.
+
+371
+00:27:52,960 --> 00:27:54,360
+Okay, then, you have no choice.
+
+372
+00:27:56,640 --> 00:27:57,640
+Understand?
+
+373
+00:28:02,120 --> 00:28:03,120
+Let's go.
+
+374
+00:28:18,680 --> 00:28:22,160
+- You're all right. We'll take care of you.
+- I wanna speak to the police.
+
+375
+00:28:22,240 --> 00:28:25,040
+Chief! He wants to talk.
+
+376
+00:28:28,880 --> 00:28:30,400
+- Hello.
+- The guy who pushed me...
+
+377
+00:28:31,280 --> 00:28:32,760
+His name is Keller.
+
+378
+00:28:32,840 --> 00:28:33,960
+Jean-Luc Keller.
+
+379
+00:28:35,400 --> 00:28:37,160
+He stole the Black Pearl.
+
+380
+00:28:39,400 --> 00:28:42,320
+Calling all units,
+we're searching for a Jean-Luc Keller,
+
+381
+00:28:42,400 --> 00:28:45,440
+for attempted murder
+and for stealing the Black Pearl.
+
+382
+00:28:51,440 --> 00:28:52,440
+Hello?
+
+383
+00:28:52,520 --> 00:28:54,960
+<i>Where does Lupin listen
+to his favorite music?</i>
+
+384
+00:28:55,760 --> 00:28:56,760
+Why are you asking?
+
+385
+00:28:57,680 --> 00:28:59,560
+<i>Listen to me, you were right.</i>
+
+386
+00:29:00,640 --> 00:29:01,640
+<i>Diop is alive.</i>
+
+387
+00:29:02,240 --> 00:29:05,080
+<i>What? But... but...
+but how... how do you know that?</i>
+
+388
+00:29:05,160 --> 00:29:06,480
+Diop's mother is in Paris.
+
+389
+00:29:06,560 --> 00:29:08,880
+She came to see me
+to set up a meeting with her son.
+
+390
+00:29:08,960 --> 00:29:13,000
+At the place where the Gentleman listens
+to his favorite music, so figure it out.
+
+391
+00:29:14,200 --> 00:29:16,600
+MEET TONIGHT WHERE THE GENTLEMAN
+LISTENS TO HIS FAVORITE SONG
+
+392
+00:29:23,840 --> 00:29:25,920
+<i>We're gonna use her to find Diop,</i>
+
+393
+00:29:26,000 --> 00:29:28,640
+so where does Lupin go to listen to music?
+
+394
+00:29:28,720 --> 00:29:30,200
+Where does Lupin go? Hang on.
+
+395
+00:29:30,280 --> 00:29:32,200
+<i>Let me think. Hold on, a concert...</i>
+
+396
+00:29:32,280 --> 00:29:35,840
+There's one in The Woman With Two Smiles,
+but it takes place in Vichy.
+
+397
+00:29:35,920 --> 00:29:37,240
+No, no, that's too far.
+
+398
+00:29:37,760 --> 00:29:39,880
+<i>Okay, where is there a concert?</i>
+
+399
+00:29:39,960 --> 00:29:42,440
+A concert, a concert...
+In The Mysterious Mansion!
+
+400
+00:29:42,520 --> 00:29:44,640
+- At Opéra Garnier.
+<i>- You're sure?</i>
+
+401
+00:29:44,720 --> 00:29:47,480
+- I'm certain.
+<i>- Perfect. Thanks for the info.</i>
+
+402
+00:30:05,600 --> 00:30:08,880
+What do you wanna do? Technically,
+you can't play without a coach.
+
+403
+00:30:08,960 --> 00:30:10,640
+I'll give you a minute to decide.
+
+404
+00:30:10,720 --> 00:30:12,920
+- What do we do?
+- This is ridiculous.
+
+405
+00:30:13,000 --> 00:30:16,160
+Coach is always on us
+about being on time, then he doesn't show?
+
+406
+00:30:21,480 --> 00:30:23,520
+- What should we do?
+- Don't know.
+
+407
+00:30:24,600 --> 00:30:27,120
+- Should we play?
+- No, I don't want to.
+
+408
+00:30:27,200 --> 00:30:28,520
+We can't play without him.
+
+409
+00:30:28,600 --> 00:30:30,440
+There's no way.
+Without the coach, we can't.
+
+410
+00:30:30,520 --> 00:30:32,800
+How are we gonna do
+the new plays and changes?
+
+411
+00:30:33,440 --> 00:30:35,840
+- I know.
+- No, we can't. No way.
+
+412
+00:30:38,760 --> 00:30:39,840
+Are you forfeiting or what?
+
+413
+00:30:41,920 --> 00:30:45,360
+No. We can do it without him.
+He taught us everything we needed.
+
+414
+00:30:46,280 --> 00:30:49,560
+Everyone, hold your positions.
+If we play as a team, we can do it.
+
+415
+00:30:49,640 --> 00:30:51,240
+- Come on!
+- Let's do it!
+
+416
+00:30:51,840 --> 00:30:53,640
+- Okay.
+- One, two, three.
+
+417
+00:30:53,720 --> 00:30:54,800
+Team!
+
+418
+00:30:58,720 --> 00:31:00,040
+Let's go, Raoul!
+
+419
+00:31:10,120 --> 00:31:12,480
+Hey, Sofia? Send me a team to arrest Diop.
+
+420
+00:31:13,200 --> 00:31:15,040
+- He's at Opéra Garnier.
+<i>- Oh yeah?</i>
+
+421
+00:31:15,120 --> 00:31:17,560
+<i>I saw an ad in the paper
+with a code meant for Assane.</i>
+
+422
+00:31:18,560 --> 00:31:21,200
+You saw an ad in the paper,
+and you want me to launch an operation?
+
+423
+00:31:21,240 --> 00:31:23,120
+<i>I thought you were in touch with him.</i>
+
+424
+00:31:23,200 --> 00:31:25,800
+Lupin communicates with these codes.
+Just trust me.
+
+425
+00:31:25,880 --> 00:31:27,280
+<i>I know this was on purpose.</i>
+
+426
+00:31:28,320 --> 00:31:29,920
+SANNI
+ANONYMOUS - PARIS
+
+427
+00:31:30,000 --> 00:31:31,400
+That's the problem with you.
+
+428
+00:31:32,520 --> 00:31:33,920
+I really can't trust you.
+
+429
+00:31:34,000 --> 00:31:36,400
+If you don't believe me,
+read The Mysterious Mansion.
+
+430
+00:31:36,480 --> 00:31:39,040
+<i>- It's all in there.</i>
+- I'm tired of all this crap
+
+431
+00:31:39,760 --> 00:31:41,680
+<i>Sofia, please, listen to me.</i>
+
+432
+00:31:43,080 --> 00:31:45,960
+Youssef, I don't know
+if you're on my side or his.
+
+433
+00:33:06,400 --> 00:33:07,400
+Listen,
+
+434
+00:33:07,760 --> 00:33:08,760
+my son.
+
+435
+00:33:09,360 --> 00:33:10,360
+Listen.
+
+436
+00:33:11,360 --> 00:33:12,600
+That beautiful sound,
+
+437
+00:33:14,000 --> 00:33:15,680
+it doesn't belong to one person.
+
+438
+00:33:16,200 --> 00:33:17,960
+It's all of ours, Assane.
+
+439
+00:33:20,520 --> 00:33:22,760
+Do you know
+what they call men like your dad?
+
+440
+00:33:25,440 --> 00:33:26,440
+A gentleman.
+
+441
+00:33:27,920 --> 00:33:28,920
+That's true.
+
+442
+00:34:24,680 --> 00:34:26,440
+- Hey, hey, hey! Sir!
+- No, no, no.
+
+443
+00:34:26,520 --> 00:34:28,080
+- Not now.
+- Come on, let's step aside.
+
+444
+00:34:28,160 --> 00:34:30,120
+- I'm with the police.
+- I'm also with the police.
+
+445
+00:34:30,160 --> 00:34:31,760
+- I'm serious.
+- Show me your ticket.
+
+446
+00:34:37,160 --> 00:34:39,320
+There. Here. Here it is. That good?
+
+447
+00:34:40,040 --> 00:34:41,520
+Okay? We good? Okay.
